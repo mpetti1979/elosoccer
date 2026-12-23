@@ -2,17 +2,17 @@
   "Juventus Torino": {
     "name": "Juventus Torino",
     "url": "https://www.soccer-rating.com/Juventus-Torino/1593/",
-    "rating_total": 2312.97,
+    "rating_total": 2314.19,
     "rating_home": 2336.2,
-    "rating_away": 2289.74,
-    "fetched_at": "2026-12-21T17:29:21.679500"
+    "rating_away": 2292.19,
+    "fetched_at": "2026-12-23T15:27:21.576558"
   },
   "AC Fiorentina": {
     "name": "AC Fiorentina",
     "url": "https://www.soccer-rating.com/AC-Fiorentina/1588/",
-    "rating_total": 2183.6,
-    "rating_home": 2199.93,
+    "rating_total": 2176.32,
+    "rating_home": 2185.37,
     "rating_away": 2167.26,
-    "fetched_at": "2026-12-21T17:29:27.695716"
+    "fetched_at": "2026-12-23T15:27:29.738480"
   }
 }
